@@ -7,7 +7,7 @@ name = "CommaFeed"
 description.en = "Personal RSS reader"
 description.fr = "Lecteur RSS personnel"
 
-version = "7.6.2~ynh1"
+version = "7.7.1~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -47,10 +47,10 @@ ram.runtime = "100M"
     rename = "commafeed"
     in_subdir = false
     extract = false
-    amd64.url = "https://github.com/Athou/commafeed/releases/download/7.6.2/commafeed-7.6.2-h2-linux-x86_64-runner"
-    amd64.sha256 = "daefdba5135ea5100a713b0ab022e6c988cc1fa6870d2f1967bee60054f4ccc9"
-    arm64.url = "https://github.com/Athou/commafeed/releases/download/7.6.2/commafeed-7.6.2-h2-linux-aarch_64-runner"
-    arm64.sha256 = "8d06be36527a10c42d4572c7d37cf1c384c0b62f6afa66a9539db441150e4b59"
+    amd64.url = "https://github.com/Athou/commafeed/releases/download/7.7.1/commafeed-7.7.1-h2-linux-x86_64-runner"
+    amd64.sha256 = "8f33749216ff26cf9851a2ac28f33e33611dcca8718f59e691f3277c81856d8d"
+    arm64.url = "https://github.com/Athou/commafeed/releases/download/7.7.1/commafeed-7.7.1-h2-linux-aarch_64-runner"
+    arm64.sha256 = "9bda20d2955a254f568f925a3ba15212e57c26c3419d5c494581bb09ad581572"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = "commafeed-\\d+\\.\\d+\\.\\d+-h2-linux-x86_64-runner"
