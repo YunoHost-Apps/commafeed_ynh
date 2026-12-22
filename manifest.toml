@@ -64,7 +64,7 @@ ram.runtime = "100M"
     main.url = "/"
     main.auth_header = false
 
-    api.url = "rest/googlereader
+    api.url = "rest/googlereader"
     api.additional_urls = ["/rest/fever"]
     api.auth_header = false
     api.show_tile = false
